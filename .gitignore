@@ -1,0 +1,8 @@
+# Ignore IntelliJ project files
+.idea/
+
+# Ignore compiled Java files
+*.class
+
+# Ignore build output folder
+out/
